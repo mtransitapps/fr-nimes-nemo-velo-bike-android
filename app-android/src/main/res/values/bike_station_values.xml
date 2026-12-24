@@ -8,8 +8,8 @@
     <string name="bike_station_area_min_lng">4.31</string>
     <string name="bike_station_area_max_lng">4.43</string>
     <string name="bike_station_color">2271B3</string> <!-- BLUE -->
-    <color name="bike_station_value1_color">#E85647</color> <!-- RED -->
-    <color name="bike_station_value1_color_bg">#E85647</color> <!-- RED -->
+    <color name="bike_station_value1_color">#DC2E31</color> <!-- RED -->
+    <color name="bike_station_value1_color_bg">#DC2E31</color> <!-- RED -->
     <color name="bike_station_value1_sub_value1_color">#2271B3</color> <!-- BLUE -->
     <color name="bike_station_value1_sub_value1_color_bg">#2271B3</color> <!-- BLUE -->
     <color name="bike_station_value2_color">#FFFFFF</color> <!-- WHITE -->
